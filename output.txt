@@ -1,0 +1,21 @@
+Command exited with code 0.
+
+Command output:
+
+FullName                                                                                 
+--------                                                                                 
+C:\Users\Sayan Dutta\.gemini\antigravity\scratch\invictus-deploy\index.html              
+C:\Users\Sayan Dutta\.gemini\antigravity\scratch\invictus-deploy\assets\favicon.svg      
+C:\Users\Sayan Dutta\.gemini\antigravity\scratch\invictus-deploy\assets\invictus-logo.jpg
+C:\Users\Sayan Dutta\.gemini\antigravity\scratch\invictus-deploy\scripts\animations.js   
+C:\Users\Sayan Dutta\.gemini\antigravity\scratch\invictus-deploy\scripts\data.js         
+C:\Users\Sayan Dutta\.gemini\antigravity\scratch\invictus-deploy\scripts\main.js         
+C:\Users\Sayan Dutta\.gemini\antigravity\scratch\invictus-deploy\scripts\navigation.js   
+C:\Users\Sayan Dutta\.gemini\antigravity\scratch\invictus-deploy\scripts\portals.js      
+C:\Users\Sayan Dutta\.gemini\antigravity\scratch\invictus-deploy\styles\animations.css   
+C:\Users\Sayan Dutta\.gemini\antigravity\scratch\invictus-deploy\styles\base.css         
+C:\Users\Sayan Dutta\.gemini\antigravity\scratch\invictus-deploy\styles\components.css   
+C:\Users\Sayan Dutta\.gemini\antigravity\scratch\invictus-deploy\styles\layout.css       
+C:\Users\Sayan Dutta\.gemini\antigravity\scratch\invictus-deploy\styles\variables.css    
+
+
